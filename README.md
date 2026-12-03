@@ -28,5 +28,5 @@ A single-page styled personal portfolio website built with HTML5 and external CS
 
 ## Links
 
-* **Live Website:** [View Live Website]
+* **Live Website:** [View Live Website] https://anshika-2026.github.io/WEB-DEV-Assignment-2/Assignment%202/
 
